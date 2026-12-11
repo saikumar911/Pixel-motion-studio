@@ -1,0 +1,8 @@
+{
+  "name": "PixelMotion Studio",
+  "description": "Professional 2D & 3D pixel-art creation, skeletal bone rigging, inverse kinematics, shader pipeline, and animation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
